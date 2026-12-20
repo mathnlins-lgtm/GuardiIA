@@ -1,5 +1,5 @@
 # GuardiIA
-Agente de IA O agente de IA configurado como um tutor especialista em cibersegurança com foco direto nas análises e respostas.
+Agente de IA  configurado como um tutor especialista em cibersegurança com foco direto nas análises e respostas.
 Skill de análise de vulnerabilidades: SKILL.md
 
 Define o fluxo para identificar falhas por ordem de criticidade, apontar onde está o problema, explicar o mecanismo de forma didática (conectando à tríade CID), descrever o impacto conceitual e mostrar a correção segura.
